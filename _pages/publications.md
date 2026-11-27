@@ -45,7 +45,7 @@ Saffin, L., Hodges, K. I., Bourdin, S., Fiorino, M., Methven, J., Vidale, P. L.,
 <div class="pub-entry" markdown="1" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0;">
 <div markdown="1">
   
-Scussolini, P., Lee, C.-Y., Ramsay, H., Oderiz, I., Ribberink, M., **Baker, A. J.**, Feng, X., Molina, M. J., Reale, M., Wang, Z., Zarzycki, C., Wehner, M., Tam, F. l.-H., Macholl, J., Ritchie, E. A., Sharma, S., Li, H., Camargo, S. Tropical cyclone impact chains: multidisciplinary review of the links between storm features, hazards and impacts, and their changes through time. Under review, *Reviews of Geophysics*.
+Scussolini, P., Ramsay, H., Odériz, I., Lee, C.-Y., **Baker, A. J.**, Camargo, S. J., Feng, X., Tam, F. I.-H., Li, H., Macholl, J. D., Molina, M. J., Reale, M., Ribberink, M., Sharma, S., Wang, Z., Wehner, M., Zarzycki, C. Tropical cyclone impact chains: multidisciplinary review of the links between storm features, hazards and impacts, and their changes through time. Under review, *Reviews of Geophysics*.
 </div>
 
 <div class="altmetric-embed" data-badge-type="donut" data-doi=""></div>
